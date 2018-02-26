@@ -17,8 +17,30 @@
 
 4. 앱 대시보드 내에 Audience Network를 추가 합니다.
 ![](https://user-images.githubusercontent.com/36257621/36656771-1ff41448-1b0d-11e8-95ac-b2648daa814d.png)
+1) "설정" 버튼 클릭
 기존에 APP에 Audience Network가 추가 되어 있을 경우 이 단계를 건너 뛰어도 됩니다.
 
-5. Audience Network 에 광고할 앱의 상세 정보를 등록 후 검수 요청을 합니다.
+5. Audience Network 에 광고할 앱의 상세 정보를 등록 합니다.
 ![](https://user-images.githubusercontent.com/36257621/36656772-2020f698-1b0d-11e8-9e3e-b991e1785863.png)
+1) "앱 추가" 버튼 클릭
+2) 구글플레이 스토어에 등록된 APP URL 등록
+![](https://user-images.githubusercontent.com/36257621/36656773-204bc0f8-1b0d-11e8-8a95-3a95ea0155af.png)
+3) 새 광고 공간 만들기
+![](https://user-images.githubusercontent.com/36257621/36656775-207530aa-1b0d-11e8-9455-b7e75488f02a.png)
+- 이름 등록
+- 플랫폼 : Android app 선택
+- 광고 표시 시점 설명을 비교적 자세히 작성합니다.
+
+6. 광고 공간 만들기
+![](https://user-images.githubusercontent.com/36257621/36656777-209cd5d8-1b0d-11e8-8349-f931913bb45d.png)
+1) "광고 공간 만들기" 버튼 클릭
+- 이름, 플ㄹ
+
+7. 노출 위치 만들기
+![](https://user-images.githubusercontent.com/36257621/36656779-20c8e86c-1b0d-11e8-8878-770f7962efa2.png)
+2) 광고 공간 정보를 등록합니다.
+- 이름 등록
+- 표시형식
+  > 띠배너 : 배너 선택
+  > 전면, 엔딩 : 
 
