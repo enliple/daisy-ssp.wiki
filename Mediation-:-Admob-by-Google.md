@@ -1,6 +1,24 @@
 ## Admob - Google SDK 통합 구현 Guide
 
-       
+> ## 앱 추가
+
+![](https://user-images.githubusercontent.com/36257621/36663159-03953162-1b24-11e8-9e26-2acb5be9d265.png)
+
+#### 앱 게시 여부에 따라 앱정보 입력
+
+- 앱 게시 여부를 선택합니다.
+
+![](https://user-images.githubusercontent.com/36257621/36663208-28858152-1b24-11e8-92bb-bc1419b22628.jpg)
+
+- '예'일 경우
+   (검색창에 앱 이름을 입력하여 검색한 후, '추가'를 클릭합니다.)
+
+![](https://user-images.githubusercontent.com/36257621/36663285-74683bc8-1b24-11e8-9694-2a950588d22b.jpg)
+
+- '아니오'일 경우
+   (앱 이름을 입력하고 플랫폼을 선택한 후, '추가'를 클릭합니다.)
+
+![](https://user-images.githubusercontent.com/36257621/36663418-db104730-1b24-11e8-97e7-b78b306e28b0.jpg)
 
 > ## 광고단위 생성
 > 
