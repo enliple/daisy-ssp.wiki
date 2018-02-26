@@ -21,7 +21,8 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 프로젝트에 소스로 Daisy Mediation SDK를 포함 시키려면 Daisy Mediation base SDK 를 모듈로 추가하십시오.(필수)
 
 
-`repositories { 
+`
+repositories { 
                        jcenter() 
 }
 
@@ -29,6 +30,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
  dependencies {
                     compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.6')
 
-} `
+}
+ `
 
 
