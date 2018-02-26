@@ -140,7 +140,7 @@ Sample Project 의 MainActivity를 참조하세요.
 
 * 레이아웃 XML에서 배너 광고를위한 슬롯을 정의하십시오.
 
-    <com.daisy.mediation.sdk.RectBannerView
+    com.daisy.mediation.sdk.RectBannerView
         android:id="@+id/rect_banner_view"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -150,10 +150,10 @@ Sample Project 의 MainActivity를 참조하세요.
 
 * Java Code 로 배너 광고 View 생성 방법 입니다.
     
-    RectBannerView rv = new RectBannerView(this);
-    LinearLayout layout = (LinearLayout)
-    findViewById(R.id.banner_layout);
-    layout.addView(rv);
+     RectBannerView rv = new RectBannerView(this);
+     LinearLayout layout = (LinearLayout)
+     findViewById(R.id.banner_layout);
+     layout.addView(rv);
 
 * Banner 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
 
@@ -175,3 +175,54 @@ Sample Project 의 MainActivity를 참조하세요.
             }
       }); 
 
+***
+
+
+## 7. 배너 광고
+전면 광고는 전체 화면으로 제공하며 미리 데이터를 로드 하여 대기 시간없이 원하는 이벤트에 바로 표시 됩니다.
+
+### 선결요건
+앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
+### 샘플코드
+전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
+
+### 전면광고 호출
+
+    mDaisySDK.InterstitialLoad();
+
+* 등록된 네트워크들로 동시에 광고 캐싱을 시작합니다.
+
+
+    mDaisySDK.InterstitialShow();
+
+* 등록된 네트워크의 순서에 맞춰 캐싱된 광고를 보여줍니다.
+* isInterstitialAdLoad() 값이 true 일때 InterstitialShow() 를 호출하세요.
+
+
+
+    mDaisySDK.InterstitialLoadShow();
+
+* 등록된 네트워크의 순서에 맞춰 광고 Load 후 전면광고를 보여줍니다.
+* 개별로 순서에 맞춰 load 하므로 몇초의 지연이 있을 수 있습니다.
+
+
+Interstitial 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
+    
+      mDaisySDK.setDaisyInterstitialCallback(new iDaisyInterstitialCallback() {
+         @Override
+         public void onLoadedAdInfo(boolean result, String errorstr) {
+            if (result) {
+               //광고 로딩 성공
+            } else {
+               //광고 없음
+               if (errorstr.equals(DaisyKey.EMPTY_AD)) {
+
+               } else {
+                    //기타 오류
+                    System.out.println("daisy sdk ad loading error : " + errorstr);
+                    finish();
+               }
+            }
+         }
+     });
