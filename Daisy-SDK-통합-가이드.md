@@ -70,7 +70,7 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
 
 * <Application> 안에 아래와 같이 지면코드를 추가합니다. 
   (사용하는 지면코드만 선언)
-* 쓰지 않는 지면코드는 선언하지 마십시오.
+* 사용하지 않는 지면코드는 선언하지 마십시오.
 
     <!-- [START] DaisySDK 추가 부분 -->
     <meta-data
@@ -94,8 +94,6 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
          android:name="com.mobon.sdk.MediaCode"
          android:value="YOUR_MEDIA_CODE" />
  
-
- ㅇㅁㄴㅇㄹ
 
 
 
