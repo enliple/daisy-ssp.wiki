@@ -71,28 +71,29 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
 * <Application> 안에 아래와 같이 지면코드를 추가합니다. 
   (사용하는 지면코드만 선언)
 * 쓰지 않는 지면코드는 선언하지 마십시오.
-
-    <!-- [START] DaisySDK 추가 부분 -->
-    <meta-data
-        android:name="com.daisy.mediation.sdk.BannerCode"
-        android:value="@string/daisy_banner_code" />
-    <meta-data
-        android:name="com.daisy.mediation.sdk.DisplayCode"
-        android:value="@string/daisy_display_code" />
-    <meta-data
-        android:name="com.daisy.mediation.sdk.IntroCode"
-        android:value="@string/daisy_intro_code" />
-    <meta-data
-        android:name="com.daisy.mediation.sdk.EndingCode"
-        android:value="@string/daisy_ending_code" />
-    <meta-data
-        android:name="com.daisy.mediation.sdk.FullEndingCode"
-        android:value="@string/daisy_full_ending_code" />
-
-    <!-- [START] ABTEST 시 MobonSDK 추가 부분 optional-->
-    <meta-data
-        android:name="com.mobon.sdk.MediaCode"
-        android:value="YOUR_MEDIA_CODE" />
+     <!-- [START] DaisySDK 추가 부분 -->
+     <meta-data
+         android:name="com.daisy.mediation.sdk.BannerCode"
+         android:value="@string/daisy_banner_code" />
+     <meta-data
+         android:name="com.daisy.mediation.sdk.DisplayCode"
+         android:value="@string/daisy_display_code" />
+     <meta-data
+         android:name="com.daisy.mediation.sdk.IntroCode"
+         android:value="@string/daisy_intro_code" />
+     <meta-data
+         android:name="com.daisy.mediation.sdk.EndingCode"
+         android:value="@string/daisy_ending_code" />
+     <meta-data
+         android:name="com.daisy.mediation.sdk.FullEndingCode"
+         android:value="@string/daisy_full_ending_code" />
+      
+     <!-- [START] ABTEST 시 MobonSDK 추가 부분 optional-->
+     <meta-data
+         android:name="com.mobon.sdk.MediaCode"
+         android:value="YOUR_MEDIA_CODE" />
+    
+ 
 
 
 
