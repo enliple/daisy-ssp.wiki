@@ -60,9 +60,9 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 ### 지원 SDK 네트워크
  | 이름 | 네트워크 SDK | SDK 버전 | 지원되는 광고 형식 |
  | :------------ | :-----------: | :-------------------: |-------------------: |
- | Daisy SDK | Android | 0.9.0.6 | 배너, 전면 광고, 엔딩 광고, 인트로 광고 |
- | AdMob | Android | 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
- | Facebook audience network | Android | 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
+ | Daisy SDK | [Android](http://docs.onemobilesdk.aol.com/android-ad-sdk/index.html) | 0.9.0.6 | 배너, 전면 광고, 엔딩 광고, 인트로 광고 |
+ | AdMob | [Android](https://developers.google.com/admob/android/sdk)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
+ | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
 
  
 
