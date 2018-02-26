@@ -65,6 +65,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
  | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
 
 [Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
+
 [ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
 
 ***
