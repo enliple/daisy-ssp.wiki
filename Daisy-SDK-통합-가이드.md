@@ -140,7 +140,8 @@ Sample Project 의 MainActivity를 참조하세요.
 
 * 레이아웃 XML에서 배너 광고를위한 슬롯을 정의하십시오.
 
-    com.daisy.mediation.sdk.RectBannerView
+>    <!--  -->    
+    <com.daisy.mediation.sdk.RectBannerView
         android:id="@+id/rect_banner_view"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -150,6 +151,7 @@ Sample Project 의 MainActivity를 참조하세요.
 
 * Java Code 로 배너 광고 View 생성 방법 입니다.
     
+>    <!--  -->    
      RectBannerView rv = new RectBannerView(this);
      LinearLayout layout = (LinearLayout)
      findViewById(R.id.banner_layout);
@@ -188,19 +190,18 @@ Sample Project 의 MainActivity를 참조하세요.
 전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
 
 ### 전면광고 호출
-
+>   <!--  -->    
     mDaisySDK.InterstitialLoad();
 
 * 등록된 네트워크들로 동시에 광고 캐싱을 시작합니다.
 
-
+>   <!--  -->    
     mDaisySDK.InterstitialShow();
 
 * 등록된 네트워크의 순서에 맞춰 캐싱된 광고를 보여줍니다.
 * isInterstitialAdLoad() 값이 true 일때 InterstitialShow() 를 호출하세요.
 
-
-
+>   <!--  -->    
     mDaisySDK.InterstitialLoadShow();
 
 * 등록된 네트워크의 순서에 맞춰 광고 Load 후 전면광고를 보여줍니다.
