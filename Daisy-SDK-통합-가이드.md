@@ -10,6 +10,13 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 (광고 단위 생성 관련 문의 : daisy6@daisy6.com)
 
 
+***
+[Daisy SDK 다운받기](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip)
+***
+
+
+
+
 ### 요구 사항 및 종속성
 * Android 4.0 (API 버전 14) 이상
 * Google Play 서비스 10.2.0 이상 권장
