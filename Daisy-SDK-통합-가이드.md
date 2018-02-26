@@ -157,21 +157,21 @@ Sample Project 의 MainActivity를 참조하세요.
 
 * Banner 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
 
-    mDaisySDK.setDaisyBannerCallback(new iDaisyBannerCallback() {
-        @Override
-        public void onLoadedAdInfo(boolean result, String errorstr) {
-            if (result) {
-            //광고 로딩 성공
-    
-            } else {
-                //광고 없음
-                if (errorstr.equals(DaisyKey.EMPTY_AD)) {
-    
-                } else {
-                      //기타 오류
-                      System.out.println("daisy sdk ad loading error : " + errorstr);
-                       }
-                }
-           }
-    });
+      mDaisySDK.setDaisyBannerCallback(new iDaisyBannerCallback() {
+         @Override
+         public void onLoadedAdInfo(boolean result, String errorstr) {
+             if (result) {
+             //광고 로딩 성공
+     
+             } else {
+                 //광고 없음
+                 if (errorstr.equals(DaisyKey.EMPTY_AD)) {
+     
+                 } else {
+                       //기타 오류
+                       System.out.println("daisy sdk ad loading error : " + errorstr);
+                        }
+                 }
+            }
+      }); 
 
