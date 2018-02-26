@@ -19,6 +19,7 @@
 
 기존에 APP이 등록되어 있을 경우 이 단계를 건너 뛰어도 됩니다.
 
+
 4. 앱 대시보드 내에 Audience Network를 추가 합니다.
 
 ![](https://user-images.githubusercontent.com/36257621/36656771-1ff41448-1b0d-11e8-95ac-b2648daa814d.png)
@@ -33,6 +34,7 @@
 (1) "앱 추가" 버튼 클릭
 (2) 구글플레이 스토어에 등록된 APP URL 등록
 ![](https://user-images.githubusercontent.com/36257621/36656773-204bc0f8-1b0d-11e8-8a95-3a95ea0155af.png)
+
 
 6. 광고 공간 만들기
 
