@@ -227,3 +227,62 @@ Interstitial 의 Listener 를 제공합니다.이벤트를 수신하려면 List
             }
          }
      });
+
+
+***
+
+## 8. 엔딩 광고
+엔딩 광고는 전체 화면으로 제공하며 미리 데이터를 로드 하여 대기 시간없이 원하는 이벤트에 바로 표시 됩니다.
+
+### 선결 요건
+앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
+### 샘플 코드
+전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
+
+### 엔딩광고 호출
+>   <!-- -->
+    mDaisySDK.EndingAdLoad();
+* 등록된 네트워크들로 동시에 광고 캐싱을 시작합니다.
+* 엔딩광고가 뜨는 Activity 의 onCreate()에 호출을 권장합니다.
+
+>   <!-- -->
+    mDaisySDK.EndingAdShow();
+* 등록된 네트워크의 순서에 맞춰 캐싱된 광고를 보여줍니다.
+* isEndingAdLoad() 값이 true 일때 EndingAdShow() 를 호출하세요.
+
+>   <!-- -->
+    mDaisySDK.EndingAdLoadShow();
+* 등록된 네트워크의 순서에 맞춰 광고 Load 후 엔딩광고를 보여줍니다.
+* 개별로 순서에 맞춰 load 하므로 몇초의 지연이 있을 수 있습니다.
+
+Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
+
+>    <!-- -->
+    mDaisySDK.setDaisyEndingCallback(new iDaisyEndingPopupCallback() {
+        @Override
+        public void onLoadedAdInfo(boolean result, String errorstr) {
+            if (result) {
+                //광고 로딩 성공
+            } else {
+                //광고 없음
+               if (errorstr.equals(DaisyKey.EMPTY_AD)) {
+
+               } else {
+                   //기타 오류
+                   System.out.println("daisy sdk ad loading error : " + errorstr);     
+                   finish();
+               }
+           }
+        }
+    }); 
+    
+    @Override
+    public void onBackPressed() {
+        if (mDaisySDK.isEndingAdLoad())
+        mDaisySDK.EndingAdShow();
+    else
+        super.onBackPressed();
+    }
+
+
