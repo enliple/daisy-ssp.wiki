@@ -64,7 +64,8 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
  | AdMob | [Android](https://developers.google.com/admob/android/sdk)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
  | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
 
-
+[Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
+[ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
 
 ***
 
@@ -289,8 +290,8 @@ Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener I
 ***
 
 ### 8. 광고 JSON DATA
-* 광고 JSON DATA는 Mediation 이 동작하지 않습니다.(Mobon Ad Only)
-* Daisy 담당자와 협의 후 사용바랍니다.
+**_* 광고 JSON DATA는 Mediation 이 동작하지 않습니다.(Mobon Ad Only)_**
+**_* Daisy 담당자와 협의 후 사용바랍니다._**
 
 ***
 기존 App 형태에 맞게 layout 구성을 위한 광고 데이터 요청시
@@ -319,4 +320,28 @@ Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener I
     mDaisySDK.getDaisyAdData(DaisyKey.META_DATA_ENDING_CODE);
 
 
+
+Json data 키값 정의
+>   <!-- -->
+    dsplogo DSP 로고 //optional
+    plogo 광고 로고
+    pnm 광고 상품 명
+    price 광고 상품 가격
+    img 광고 이미지
+    purl 상품 클릭 시, 이동 URL
+    vurl 노출 callback url //optional
+
+* pnm 값이 비었을 경우 price 값도 비어서 넘어갑니다.
+
+***
+
+
+### 9. SDK A/B TEST
+A/B test 를 위해서는 mobon mediacode를 필요로 하며 androidManifest.xml 에 아래와 같이 code를 삽입합니다.
+
+    <meta-data
+        android:name="com.mobon.sdk.MediaCode"
+        android:value="YOUR_MEDIA_CODE" />
+
+A/B test setting 시 daisy 광고와 mobon 광고가 번갈아 가며 노출됩니다.
 
