@@ -65,6 +65,9 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
  | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.2 | 배너, 전면 광고, 엔딩 광고 |
 
 
+
+***
+
 ## 3. SDK Manifest 업데이트
 SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다.
 
@@ -96,6 +99,8 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
         android:value="YOUR_MEDIA_CODE" />
 
 
+***
+
 ## 4. SDK 테스트
 Daisy 및 중재 된 네트워크로 앱을 게시하기 전에 통합이 제대로 작동하는지 테스트해야합니다.
 
@@ -105,3 +110,29 @@ Daisy 및 중재 된 네트워크로 앱을 게시하기 전에 통합이 제대
 * Gradle 에 광고 네트워크 모듈을 선언 하였는지 확인하십시오.
 * Android Manifest 에 지면코드가 올바로 선언되었는지 확인하십시오 .
 * Daisy 관리 페이지에서 타사 네트워크 정보를 추가 하였는지 확인하십시오.
+
+### 광고 노출이 안될 경우
+* 위의 통합 검토를 다시 확인하세요.
+* Daisy SDK 의 SetLog(true) 를 선언하여 logcat 을 확인하세요.
+* daisy6@daisy6.com 으로 문의 바랍니다.
+
+***
+## 5. SDK 실행 방법
+Sample Project 의 MainActivity를 참조하세요.
+
+    private DaisySDK mDaisySDK;
+    mDaisySDK = new DaisySDK(this);
+
+필요에 따라 log 여부를 선언합니다.
+    mDaisySDK.setLog(true);
+
+***
+
+## 6. 배너 광고
+배너 광고는 대개 앱 화면의 상단 또는 하단에 표시됩니다. 앱에 코드를 추가하는 데는 몇 줄의 코드 만 필요합니다.
+
+### 선결 요건
+앱에 배너 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
+### 샘플 코드
+전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
