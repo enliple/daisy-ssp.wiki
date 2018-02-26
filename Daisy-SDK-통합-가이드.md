@@ -1,22 +1,19 @@
 # 이 문서에서는 Daisy Mediation SDK를 Android 애플리케이션과 통합하는 프로세스에 대해 자세히 설명합니다.
 ***
 
-## 시작하기
+## 1. 시작하기
+
 ### 다음은 기본적인 통합 단계입니다.
 프로젝트에 SDK 및 종속성을 추가하십시오.
 Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다. 
 
 (광고 단위 생성 관련 문의 : daisy6@daisy6.com)
 
-***
-
 
 ### 요구 사항 및 종속성
 * Android 4.0 (API 버전 14) 이상
 * Google Play 서비스 10.2.0 이상 권장
 
-
-***
 
 ### Gradle 통합
 프로젝트에 소스로 Daisy Mediation SDK를 포함 시키려면 Daisy Mediation base SDK 를 모듈로 추가하십시오.(_**필수**_)
@@ -28,5 +25,35 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 
     dependencies {
                  compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.6')
+    } 
+
+
+***
+ 
+ 
+ 
+## 2. SDK 모듈화
+
+Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따라 추가 할 수 있도록 모듈화 하고 있습니다. 사용하실 모듈을 프로젝트의 build.gradle 에 추가 하십시오.
+
+
+    Dependensies{
+    compile(com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.6’) //필수
+
+    //google admob – optional 
+    compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.2') {
+      transitive = true
+      exclude group: 'com.google.android.gms’
+    }
+    
+    //facebook - optional
+    compile('com.daisy.facebook:Daisy-Mediation-FaceBook:0.9.0.2’)
+    }
+
+### 참고
+타사 네트워크 SDK 및 어댑터를 추가하는 경우 dex 오류가 발생하면 build.gradle 파일에서 다중 이퀄라이징을 활성화해야 할 수 있습니다.
+
+    defaultConfig { 
+           multiDexEnable true 
     } 
 
