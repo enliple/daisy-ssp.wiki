@@ -138,7 +138,7 @@ Sample Project 의 MainActivity를 참조하세요.
 앱에 배너 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
 
 ### 샘플 코드
-전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오.
+전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오.
 
 * 레이아웃 XML에서 배너 광고를위한 슬롯을 정의하십시오.
 
@@ -188,7 +188,7 @@ Sample Project 의 MainActivity를 참조하세요.
 ### 선결요건
 앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
 
-### 샘플코드
+### 샘플 코드
 전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오 .
 
 ### 전면광고 호출
@@ -240,7 +240,7 @@ Interstitial 의 Listener 를 제공합니다.이벤트를 수신하려면 List
 앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
 
 ### 샘플 코드
-전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
+전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오 .
 
 ### 엔딩광고 호출
 >   <!-- -->
