@@ -124,6 +124,7 @@ Sample Project 의 MainActivity를 참조하세요.
     mDaisySDK = new DaisySDK(this);
 
 필요에 따라 log 여부를 선언합니다.
+
     mDaisySDK.setLog(true);
 
 ***
@@ -135,4 +136,42 @@ Sample Project 의 MainActivity를 참조하세요.
 앱에 배너 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
 
 ### 샘플 코드
-전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오 .
+전체 예제를 보려면 DaisySDK_Mediation_Sample 를 확인하십시오.
+
+* 레이아웃 XML에서 배너 광고를위한 슬롯을 정의하십시오.
+
+    <com.daisy.mediation.sdk.RectBannerView
+        android:id="@+id/rect_banner_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:daisy_ad_code="@string/daisy_banner_code"
+    />
+
+* Java Code 로 배너 광고 View 생성 방법 입니다.
+    
+    RectBannerView rv = new RectBannerView(this);
+    LinearLayout layout = (LinearLayout)
+    findViewById(R.id.banner_layout);
+    layout.addView(rv);
+
+* Banner 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
+
+    mDaisySDK.setDaisyBannerCallback(new iDaisyBannerCallback() {
+        @Override
+        public void onLoadedAdInfo(boolean result, String errorstr) {
+            if (result) {
+            //광고 로딩 성공
+    
+            } else {
+                //광고 없음
+                if (errorstr.equals(DaisyKey.EMPTY_AD)) {
+    
+                } else {
+                      //기타 오류
+                      System.out.println("daisy sdk ad loading error : " + errorstr);
+                       }
+                }
+           }
+    });
+
