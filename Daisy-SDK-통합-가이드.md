@@ -286,3 +286,37 @@ Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener I
     }
 
 
+***
+
+### 8. 광고 JSON DATA
+* 광고 JSON DATA는 Mediation 이 동작하지 않습니다.(Mobon Ad Only)
+* Daisy 담당자와 협의 후 사용바랍니다.
+
+***
+기존 App 형태에 맞게 layout 구성을 위한 광고 데이터 요청시
+
+>   <!-- -->
+    // callback 선언
+    mDaisySDK.setDaisyAdCallback(new iDaisyAdCallback() {
+       @Override
+       public void onFailedDaisyAdInfo(String errorstr, int pDaisyAdFailCode) {
+          //광고 데이터 실패
+          if(errorstr.equals(DaisyKey.EMPTY_AD))
+          {
+            //광고 없음
+          }else
+          System.out.println("daisy sdk ad loading error : " + errorstr);
+       }
+   
+       @Override
+       public void onLoadedDaisyAdData(JSONObject objData) {
+           //광고 데이터 성공
+       }
+     });
+
+    // 광고 데이터 요청 
+    //발급받은 code type으로 요청
+    mDaisySDK.getDaisyAdData(DaisyKey.META_DATA_ENDING_CODE);
+
+
+
