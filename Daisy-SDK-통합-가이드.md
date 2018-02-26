@@ -94,3 +94,14 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
     <meta-data
         android:name="com.mobon.sdk.MediaCode"
         android:value="YOUR_MEDIA_CODE" />
+
+
+## 4. SDK 테스트
+###Daisy 및 중재 된 네트워크로 앱을 게시하기 전에 통합이 제대로 작동하는지 테스트해야합니다.
+
+### 통합 검토
+* 지원되는 SDK 네트워크  를 검토 하여 인증 된 최신 네트워크 SDK 버전을 사용하고 있는지 확인하십시오.
+* 지원되는 SDK 네트워크 를 검토 하여 테스트중인 광고 단위 유형이 광고 네트워크에서 지원되는지 확인하십시오.
+* Gradle 에 광고 네트워크 모듈을 선언 하였는지 확인하십시오.
+* Android Manifest 에 지면코드가 올바로 선언되었는지 확인하십시오 .
+* Daisy 관리 페이지에서 타사 네트워크 정보를 추가 하였는지 확인하십시오.
