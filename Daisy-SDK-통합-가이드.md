@@ -95,6 +95,8 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
     
  
 
+ ㅇㅁㄴㅇㄹ
+
 
 
 
