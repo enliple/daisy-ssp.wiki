@@ -29,6 +29,7 @@
 
 
 5. Audience Network 에 광고할 앱의 상세 정보를 등록 합니다.
+
 ![](https://user-images.githubusercontent.com/36257621/36656772-2020f698-1b0d-11e8-9e3e-b991e1785863.png)
 
 (1) "앱 추가" 버튼 클릭
