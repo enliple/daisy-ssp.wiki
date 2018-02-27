@@ -1,8 +1,6 @@
 ### 이 문서에서는 Daisy Mediation SDK를 Android 애플리케이션과 통합하는 프로세스에 대해 자세히 설명합니다.
 ***
-**
-Release Note
-**
+### [Release Notes](https://github.com/enliple/daisy-ssp/wiki/Release-Notes)
 
 ## 1. 시작하기
 
