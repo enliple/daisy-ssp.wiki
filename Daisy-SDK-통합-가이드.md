@@ -194,6 +194,9 @@ Sample Project 의 MainActivity를 참조하세요.
 
 ### 선결요건
 앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+[Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
+
+[ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
 
 ### 샘플 코드
 전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오 .
