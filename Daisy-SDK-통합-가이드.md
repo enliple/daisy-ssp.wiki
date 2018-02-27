@@ -144,6 +144,10 @@ Sample Project 의 MainActivity를 참조하세요.
 ### 선결 요건
 앱에 배너 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
 
+[Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
+
+[ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
+
 ### 샘플 코드
 전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오.
 
@@ -189,11 +193,12 @@ Sample Project 의 MainActivity를 참조하세요.
 ***
 
 
-## 7. 배너 광고
+## 7. 전면 광고
 전면 광고는 전체 화면으로 제공하며 미리 데이터를 로드 하여 대기 시간없이 원하는 이벤트에 바로 표시 됩니다.
 
 ### 선결요건
 앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
 [Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
 
 [ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
@@ -248,6 +253,10 @@ Interstitial 의 Listener 를 제공합니다.이벤트를 수신하려면 List
 
 ### 선결 요건
 앱에 전면 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
+[Facebook Audience Network 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Facebook-Audience-Network)
+
+[ADmob 설정 가이드](https://github.com/enliple/daisy-ssp/wiki/Mediation-:-Admob-by-Google)
 
 ### 샘플 코드
 전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오 .
@@ -356,3 +365,4 @@ A/B test 를 위해서는 mobon mediacode를 필요로 하며 androidManifest.xm
 
 A/B test setting 시 daisy 광고와 mobon 광고가 번갈아 가며 노출됩니다.
 
+(문의사항 :  daisy6@daisy6.com )
