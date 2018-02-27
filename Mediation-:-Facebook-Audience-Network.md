@@ -70,6 +70,7 @@
 ![](https://user-images.githubusercontent.com/36257621/36656780-20f85e08-1b0d-11e8-9c89-1661fab8a5aa.png)
 
    (1) 노출 위치 ID 값을 daisy 운영자에게 전달하여 코드 등록 요청을 합니다.
+
    (담당자 : daisy6@daisy6.com)
 
 
