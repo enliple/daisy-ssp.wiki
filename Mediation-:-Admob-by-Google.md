@@ -4,6 +4,9 @@
 
 ![](https://user-images.githubusercontent.com/36257621/36663159-03953162-1b24-11e8-9e26-2acb5be9d265.png)
 
+　
+　　
+
 #### 앱 게시 여부에 따라 앱정보 입력
 
 - 앱 게시 여부를 선택합니다.
@@ -20,6 +23,9 @@
 
 ![](https://user-images.githubusercontent.com/36257621/36663418-db104730-1b24-11e8-97e7-b78b306e28b0.jpg)
 
+　
+　　
+　
 > ## 광고단위 생성
 > 
 
