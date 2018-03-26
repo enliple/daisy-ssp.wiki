@@ -1,0 +1,18 @@
+# 데이지 리포트 API 이용 가이드
+
+## 1. 개요
+Report API 를 통해 퍼블리셔의 플랫폼에 통합할 수 있습니다.
+퍼블리셔와 Daisy간 연동을 위한 데이터는 JSON으로 정의되며 HTTP 프로토콜을 사용합니다.
+
+## 2. 요청 API
+요청 API는 특정 퍼블리셔가 Daisy에 API를 요청하는 API를 의미하며 해당 퍼블리셔는 이 문서를통해 Daisy가 제공하는 통계 정보를 제공 받을 수 있습니다.
+
+### 2.1. 일자별성과
+특정 Inventory에서 수집된 광고 노출수, 클릭수, CTR, eCPM, 수익을 날짜 검색 조건을 통해서 정보를 반환합니다.
+
+* Request URI
+
+ | Base Request URL|
+ | :------------: |
+ |http://c6.daisy6.com/medi/stat?stat_key=
+9dfeeccff960aca3e9e1b0dd28be99d50c595abdc61d9fa21b173db805619e56&start_date=20180202&end_date=20180203&currency=2|
