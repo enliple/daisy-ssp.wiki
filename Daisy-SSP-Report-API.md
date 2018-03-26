@@ -83,3 +83,19 @@ JASON Example(Content-Type : application/json) <br />
 "prices”:”50”,
 }]}`
 
+
+## 3. stat_key 발급가이드
+
+1. admin.daisy6.com 에 로그인 후, 계정정보 메뉴로 이동합니다.
+
+![](https://user-images.githubusercontent.com/36257621/37889918-7efc8daa-3109-11e8-87ec-0520714e27a9.png)
+
+
+2. 비밀번호를 입력하여 보안절차를 거칩니다.
+
+![](https://user-images.githubusercontent.com/36257621/37889919-7f254952-3109-11e8-9b2e-343c18d6e870.png)
+
+
+3. 통계API KEY 를 복사하여 사용합니다.
+
+![](https://user-images.githubusercontent.com/36257621/37889920-7f4c649c-3109-11e8-8387-0c3cf508a064.png)
