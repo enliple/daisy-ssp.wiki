@@ -86,7 +86,7 @@ JASON Example(Content-Type : application/json) <br />
 
 ## 3. stat_key 발급가이드
 
-1. admin.daisy6.com 에 로그인 후, 계정정보 메뉴로 이동합니다.
+1. admin.daisy6.com 에 로그인 후, 우측 상단의 계정정보 메뉴로 이동합니다.
 
 ![](https://user-images.githubusercontent.com/36257621/37889918-7efc8daa-3109-11e8-87ec-0520714e27a9.png)
 
