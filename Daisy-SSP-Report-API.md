@@ -65,29 +65,32 @@ Content-Length: 247
 * Response Format 
 JASON Example(Content-Type : application/json) <br />
 
-`{
-"resultCd":"0",
-"resultMsg":"OK (SUCCESS)
-" resultList ":[
-{
-  “start_date”:”20180202”
-  “end_date”:”20180202”
-“currency”:”USD”
-"invent_key":""
-"imps":100000,
-"clicks":2000,
-"ecpm":1.1,
-"prices”:”500”,
-},{
-“start_date”:”20180202”
-  “end_date”:”20180202”
-“currency”:”USD”
-  "invent_key":"bgksgtg1ls8vdnv8"
-"imps":10000,
-"clicks":100,
-"ecpm":0.45”,
-"prices”:”50”,
-}]}`
+    {
+    "resultCd":"0",
+    "resultMsg":"OK (SUCCESS)
+    " resultList ":[
+      {
+        “start_date”:”20180202”
+        “end_date”:”20180202”
+        “currency”:”USD”
+        "invent_key":""
+        "imps":100000,
+        "clicks":2000,
+        "ecpm":1.1,
+        "prices”:”500”,
+      },
+      {
+        “start_date”:”20180202”
+        “end_date”:”20180202”
+        “currency”:”USD”
+        "invent_key":"bgksgtg1ls8vdnv8"
+        "imps":10000,
+        "clicks":100,
+        "ecpm":0.45”,
+        "prices”:”50”,
+      }
+        ]
+    }
 
 
 ## 4. stat_key 발급가이드
