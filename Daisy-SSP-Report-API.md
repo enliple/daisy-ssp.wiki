@@ -21,9 +21,18 @@ Report API 를 통해 퍼블리셔의 플랫폼에 통합할 수 있습니다.
 * Request parameter
 
 | Name | Description | Mandatory |
-| :--------| --------: | :---------:|
+| :--------| :-------- | :---------:|
 | stat_key | 사용자 인증키 | M |
 | start_date | 검색 시작 일자 | M |
 | end_date | 검색 종료 일자 | M |
 | currency | 화폐 단위 선택 (1=KRW, 2=USD (default : 2)| - |
 
+* JASON [Content-Type : application/json]
+
+`GET/ HTTP/1.1
+Contents-Type : application/json; charset=UTF-8
+Content-Length: 247
+{
+....
+}
+`
