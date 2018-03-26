@@ -13,5 +13,5 @@ Report API 를 통해 퍼블리셔의 플랫폼에 통합할 수 있습니다.
 * Request URI
 
 | Base Request URL |
-| :------------: |
+| :------------ |
 |http://c6.daisy6.com/medi/stat?stat_key=9dfeeccff960aca3e9e1b0dd28be99d50c595abdc61d9fa21b173db805619e56&start_date=20180202&end_date=20180203&currency=2|
