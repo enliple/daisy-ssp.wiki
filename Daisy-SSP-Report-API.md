@@ -13,5 +13,17 @@ Report API 를 통해 퍼블리셔의 플랫폼에 통합할 수 있습니다.
 * Request URI
 
 | Base Request URL |
-| :------------ |
+| :--------|
 |http://c6.daisy6.com/medi/stat?stat_key=9dfeeccff960aca3e9e1b0dd28be99d50c595abdc61d9fa21b173db805619e56&start_date=20180202&end_date=20180203&currency=2|
+|일자를 조건으로 Daisy 광고를 통해 발생한 노출수, 클릭수, eCPM, 수익 정보를 반환합니다.|
+
+
+* Request parameter
+
+| Name | Description | Mandatory |
+| :--------| --------: | :---------:|
+| stat_key | 사용자 인증키 | M |
+| start_date | 검색 시작 일자 | M |
+| end_date | 검색 종료 일자 | M |
+| currency | 화폐 단위 선택 (1=KRW, 2=USD (default : 2)| - |
+
