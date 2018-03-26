@@ -42,11 +42,11 @@ Content-Length: 247
 
 | Name | Description | Type | Mandatory | Example |
 | :--------| :-------- | :---------:|:---------:|:---------:|
-| result_code | - 0 : OK (SUCCESS)
-- 10 : The API Key value is required. (KEY 값이 필수 입니다)
-- 12 : Not a valid date format. (올바르지 않는 포맷입니다.)
-- 13 : Invalid reporting date or date range. (시작, 종료일이 올바르지 않습니다.)
-- 14 : Invalid API key. (올바르지 않은 API Key 입니다)
-- 21 : DB Error. (DB에서 문제가 발생했습니다.)
-- 22 : Not Found Data (데이터가 없습니다.)
+| result_code | - 0 : OK (SUCCESS) <br />
+- 10 : The API Key value is required. (KEY 값이 필수 입니다)<br />
+- 12 : Not a valid date format. (올바르지 않는 포맷입니다.)<br />
+- 13 : Invalid reporting date or date range. (시작, 종료일이 올바르지 않습니다.)<br />
+- 14 : Invalid API key. (올바르지 않은 API Key 입니다)<br />
+- 21 : DB Error. (DB에서 문제가 발생했습니다.)<br />
+- 22 : Not Found Data (데이터가 없습니다.)<br />
 키 | String | M | 0000 |
