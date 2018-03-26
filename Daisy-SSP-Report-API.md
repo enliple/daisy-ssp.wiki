@@ -65,10 +65,12 @@ Content-Length: 247
 * Response Format 
 JASON Example(Content-Type : application/json) <br />
 
+<pre><code>
     {
     "resultCd":"0",
     "resultMsg":"OK (SUCCESS)
-    " resultList ":[
+    " resultList ":
+     [
       {
         “start_date”:”20180202”
         “end_date”:”20180202”
@@ -89,9 +91,9 @@ JASON Example(Content-Type : application/json) <br />
         "ecpm":0.45”,
         "prices”:”50”,
       }
-        ]
+     ]
     }
-
+</pre></code>
 
 ## 4. stat_key 발급가이드
 
