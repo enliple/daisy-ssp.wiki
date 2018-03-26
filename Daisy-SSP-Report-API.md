@@ -42,11 +42,17 @@ Content-Length: 247
 
 | Name | Description | Type | Mandatory | Example |
 | :--------| :-------- | :---------:|:---------:|:---------:|
-| result_code | - 0 : OK (SUCCESS) <br />
-- 10 : The API Key value is required. (KEY 값이 필수 입니다)<br />
-- 12 : Not a valid date format. (올바르지 않는 포맷입니다.)<br />
-- 13 : Invalid reporting date or date range. (시작, 종료일이 올바르지 않습니다.)<br />
-- 14 : Invalid API key. (올바르지 않은 API Key 입니다)<br />
-- 21 : DB Error. (DB에서 문제가 발생했습니다.)<br />
-- 22 : Not Found Data (데이터가 없습니다.)<br />
-키 | String | M | 0000 |
+| result_code | - 0 : OK (SUCCESS) <br /> - 10 : The API Key value is required. (KEY 값이 필수 입니다)<br /> - 12 : Not a valid date format. (올바르지 않는 포맷입니다.)<br /> - 13 : Invalid reporting date or date range. (시작, 종료일이 올바르지 않습니다.)<br /> - 14 : Invalid API key. (올바르지 않은 API Key 입니다)<br /> - 21 : DB Error. (DB에서 문제가 발생했습니다.)<br /> - 22 : Not Found Data (데이터가 없습니다.)<br />| String | M | 0000 |
+| result_msg | | String | M | OK(success) |
+| "result_list":[{ | 성과 리스트 | String | M | |
+| start_date | 조회 시작일 | | | |
+| end_date | 조회 종료일 | | | |
+| currency | 1=KRW, 2=USD | | | |
+| inven_key | 인벤토리(매체) 아이디, <br /> type이 total 일 경우 "" 값을 넣습니다.| String | O | 2056 |
+| imps | 광고 노출수 | long | M | 12 |
+| clicks | 광고 클릭수 | long | M | 13 |
+| ecpm | 인벤토리의 eCPM <br /> USD는 전일자의 환율 적용 | long | M | 14 |
+| prices | 광고 수익<br /> USD는 전일자의 환율 적용 | long | M | 14 |
+| }]| | | | |
+
+
