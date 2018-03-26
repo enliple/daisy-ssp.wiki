@@ -56,9 +56,9 @@ Content-Length: 247
 | }]| | | | |
 
 
-* Response Format
+* Response Format 
+JASON Example(Content-Type : application/json) <br />
 
-JASON Example(Content-Type : application/json)
 `{
 "resultCd":"0",
 "resultMsg":"OK (SUCCESS)
@@ -81,6 +81,5 @@ JASON Example(Content-Type : application/json)
 "clicks":100,
 "ecpm":0.45”,
 "prices”:”50”,
-}]}
-`
+}]}`
 
