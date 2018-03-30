@@ -59,9 +59,12 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 
     //inmobi - optional
     compile('com.daisy.inmobi:Daisy-Mediation-Inmobi:0.9.0.4')
+    compile "com.squareup.picasso:picasso:2.5.2" //inmobi required
 
     //smaato - optional
+    
     compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.4')
+    
 
     //mopub - optional
     compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.4')
@@ -76,7 +79,17 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
     defaultConfig { 
            multiDexEnable true 
     } 
+inmobi sdk 는 picasso library를 추가적으로 요구합니다. minSdkVersion 15이상 요구합니다.
 
+smaato sdk 는 sample project 에 app/libs 에 SOMAAndroid-7.2.1-release.aar 를 사용 app의 app/libs 에 복사해서 사용합니다.
+              minSdkVersion 16이상 요구합니다.
+
+로컬 파일에서 SDK를 추가하는 데 필요한 app\build.gradle 파일의 예는 다음과 같습니다.
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+  
 ### 지원 SDK 네트워크
  | 이름 | 네트워크 SDK | SDK 버전 | 지원되는 광고 형식 |
  | :------------ | :-----------: | :-------------------: |-------------------: |
