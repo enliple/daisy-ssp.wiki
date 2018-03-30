@@ -85,6 +85,7 @@ smaato sdk 는 sample project 에 app/libs 에 SOMAAndroid-7.2.1-release.aar 를
               minSdkVersion 16이상 요구합니다.
 
 로컬 파일에서 SDK를 추가하는 데 필요한 app\build.gradle 파일의 예는 다음과 같습니다.
+
     repositories {
         flatDir {
             dirs 'libs'
