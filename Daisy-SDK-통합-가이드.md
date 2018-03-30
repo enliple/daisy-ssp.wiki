@@ -19,7 +19,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 
 
 ### 요구 사항 및 종속성
-* Android 4.0 (API 버전 14) 이상
+* Android 4.0 (API 버전 14) 이상 *일부 SDK는 더 높은 버전 요구
 * Google Play 서비스 10.2.0 이상 권장
 
 
@@ -32,7 +32,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
     }
 
     dependencies {
-                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.8')
+                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.12')
     } 
 
 
@@ -45,18 +45,30 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따라 추가 할 수 있도록 모듈화 하고 있습니다. 사용하실 모듈을 프로젝트의 build.gradle 에 추가 하십시오.
 
 
-    Dependensies{
-    compile(com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.8’) //필수
+    Dependensies{
+    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.12') //필수
 
     //google admob – optional 
-    compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.2') {
+    compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.4') {
       transitive = true
-      exclude group: 'com.google.android.gms’
+      exclude group: 'com.google.android.gms'
     }
     
     //facebook - optional
-    compile('com.daisy.facebook:Daisy-Mediation-FaceBook:0.9.0.2’)
-    }
+    compile('com.daisy.facebook:Daisy-Mediation-FaceBook:0.9.0.4')
+
+    //inmobi - optional
+    compile('com.daisy.inmobi:Daisy-Mediation-Inmobi:0.9.0.4')
+
+    //smaato - optional
+    compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.4')
+
+    //mopub - optional
+    compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.4')
+
+    //cauly - optional
+    compile('com.daisy.cauly:Daisy-Mediation-Cauly:0.9.0.4')
+    
 
 ### 참고
 타사 네트워크 SDK 및 어댑터를 추가하는 경우 dex 오류가 발생하면 build.gradle 파일에서 다중 이퀄라이징을 활성화해야 할 수 있습니다.
