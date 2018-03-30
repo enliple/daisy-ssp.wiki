@@ -120,6 +120,9 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
      <meta-data
         android:name="com.daisy.mediation.sdk.FullEndingCode"
         android:value="@string/daisy_full_ending_code" />
+     <meta-data
+        android:name="com.daisy.mediation.sdk.FullNativeCode"
+        android:value="@string/daisy_full_native_code" />
      
     <!-- [START] ABTEST 시 MobonSDK 추가 부분 optional-->
     <meta-data
@@ -137,6 +140,7 @@ Daisy 및 중재 된 네트워크로 앱을 게시하기 전에 통합이 제대
 * 지원되는 SDK 네트워크 를 검토 하여 테스트중인 광고 단위 유형이 광고 네트워크에서 지원되는지 확인하십시오.
 * Gradle 에 광고 네트워크 모듈을 선언 하였는지 확인하십시오.
 * Android Manifest 에 지면코드가 올바로 선언되었는지 확인하십시오 .
+* Android Manifest 에 사용하지 않는 지면코드가 선언 되어 있는지 확인하십시오.
 * Daisy 관리 페이지에서 타사 네트워크 정보를 추가 하였는지 확인하십시오.
 
 ### 광고 노출이 안될 경우
@@ -257,8 +261,7 @@ Interstitial 의 Listener 를 제공합니다.이벤트를 수신하려면 List
 
                } else {
                     //기타 오류
-                    System.out.println("daisy sdk ad loading error : " + errorstr);
-                    finish();
+                    System.out.println("daisy sdk ad loading error : " + errorstr);                    
                }
             }
          }
@@ -315,6 +318,11 @@ Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener I
                }
            }
         }
+        @Override
+            public void onClickEvent(DaisyKey.ENDING_KEYCODE event_code) {
+                if(event_code == DaisyKey.ENDING_KEYCODE.CLOSE)
+                    finish();
+            }
     }); 
     
     @Override
@@ -328,7 +336,56 @@ Ending 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener I
 
 ***
 
-### 8. 광고 JSON DATA
+## 9. 풀사이즈 네이티브 광고
+풀사이즈 네이티브 광고는 전체 화면으로 제공하여 LOCKSCREEN 과 같은 원하는 이벤트에 로드 후 표시 됩니다.
+풀사이즈 네이티브 광고는 Mediation 이 동작하지 않습니다.(Mobon Ad Only)
+### 선결 요건
+앱에 풀사이즈 네이티브 광고를 선언하려면 문서의 시작하기  단계를 따라 Daisy SDK관리 페이지에 계정을 만들고 SDK를 프로젝트에 통합해야합니다.
+
+### 샘플 코드
+전체 예제를 보려면 [DaisySDK_Mediation_Sample](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip) 를 확인하십시오 .
+
+* 레이아웃 XML에서 배너 광고를위한 슬롯을 정의하십시오.
+
+>    <!--  -->    
+    <com.daisy.mediation.sdk.FullNativeView
+        android:id="@+id/full_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:daisy_ad_code="@string/daisy_full_native_code"
+    />
+
+* Java Code 로 배너 광고 View 생성 방법 입니다.
+    
+>    <!--  -->    
+     FullNativeView fv = new FullNativeView(this);
+     LinearLayout layout = (LinearLayout)
+     findViewById(R.id.container_layout);
+     layout.addView(fv);
+
+풀사이즈 네이티브 광고 의 Listener 를 제공합니다.이벤트를 수신하려면 Listener Interface를 구현해야 합니다. 
+
+>    <!-- -->
+    mDaisySDK.setDaisyFullNativeCallback(new iDaisyFullNativeCallback() {
+            @Override
+            public void onLoadedAdInfo(boolean result, String errorstr) {
+                if (result) {
+                    //광고 로딩 성공
+                } else {
+                    //광고 없음
+                    if (errorstr.equals(DaisyKey.EMPTY_AD)) {
+
+                    } else {
+                        //기타 오류
+                        System.out.println("daisy sdk ad loading error : " + errorstr);                    
+                    }
+                }
+            }
+        });   
+
+***
+
+### 10. 광고 JSON DATA
 **_* 광고 JSON DATA는 Mediation 이 동작하지 않습니다.(Mobon Ad Only)_**
 **_* Daisy 담당자와 협의 후 사용바랍니다._**
 
@@ -375,8 +432,9 @@ Json data 키값 정의
 ***
 
 
-### 9. SDK A/B TEST
+### 11. SDK A/B TEST
 A/B test 를 위해서는 mobon mediacode를 필요로 하며 androidManifest.xml 에 아래와 같이 code를 삽입합니다.
+협의 후 사용바랍니다.
 
     <meta-data
         android:name="com.mobon.sdk.MediaCode"
