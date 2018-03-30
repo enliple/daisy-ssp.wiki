@@ -12,7 +12,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
 
 
 ***
-[Daisy SDK 다운받기](https://github.com/enliple/daisy-ssp/files/1757958/DaisySDK_Mediation_Sample.zip)
+[Daisy SDK 다운받기](https://github.com/enliple/daisy-ssp/files/1862673/DaisySDK_Mediation_Sample_0330.zip)
 ***
 
 
