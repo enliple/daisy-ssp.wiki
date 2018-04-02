@@ -32,7 +32,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
     }
 
     dependencies {
-                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.12')
+                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.14')
     } 
 
 
@@ -46,7 +46,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 
 
     Dependensies{
-    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.12') //필수
+    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.14') //필수
 
     //google admob – optional 
     compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.4') {
@@ -61,8 +61,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
     compile('com.daisy.inmobi:Daisy-Mediation-Inmobi:0.9.0.4')
     compile "com.squareup.picasso:picasso:2.5.2" //inmobi required
 
-    //smaato - optional
-    
+    //smaato - optional    
     compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.4')
     
 
