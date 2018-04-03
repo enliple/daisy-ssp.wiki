@@ -32,7 +32,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
     }
 
     dependencies {
-                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.14')
+                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.15')
     } 
 
 
@@ -46,7 +46,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 
 
     Dependensies{
-    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.14') //필수
+    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.15') //필수
 
     //google admob – optional 
     compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.4') {
@@ -201,7 +201,11 @@ Sample Project 의 MainActivity를 참조하세요.
 * Java Code 로 배너 광고 View 생성 방법 입니다.
     
 >    <!--  -->    
-     RectBannerView rv = new RectBannerView(this);
+     //string.xml 에 선언된 banner code 사용시
+     RectBannerView rv = new RectBannerView(this,DaisyKey.TYPE_ALL);
+     //각 배너별 다른 지면코드 사용시
+     RectBannerView rv = new RectBannerView(this,DaisyKey.TYPE_ALL,"지면코드");
+      
      LinearLayout layout = (LinearLayout)
      findViewById(R.id.banner_layout);
      layout.addView(rv);
