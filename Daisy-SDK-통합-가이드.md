@@ -32,7 +32,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
     }
 
     dependencies {
-                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.15')
+                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.16')
     } 
 
 
@@ -46,30 +46,35 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 
 
     Dependensies{
-    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.15') //필수
+    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.16') //필수
 
     //google admob – optional 
-    compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.4') {
+    compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.5') {
       transitive = true
       exclude group: 'com.google.android.gms'
     }
     
     //facebook - optional
-    compile('com.daisy.facebook:Daisy-Mediation-FaceBook:0.9.0.4')
+    compile('com.daisy.facebook:Daisy-Mediation-FaceBook:0.9.0.5')
 
     //inmobi - optional
-    compile('com.daisy.inmobi:Daisy-Mediation-Inmobi:0.9.0.4')
+    compile('com.daisy.inmobi:Daisy-Mediation-Inmobi:0.9.0.5')
     compile "com.squareup.picasso:picasso:2.5.2" //inmobi required
 
     //smaato - optional    
-    compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.4')
+    compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.5')
     
 
     //mopub - optional
-    compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.4')
+    compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.5')
+    compile('com.mopub:mopub-sdk:4.20.0@aar') {
+        transitive = true
+        exclude module: 'libAvid-mopub'
+        exclude module: 'moat-mobile-app-kit'
+    }
 
     //cauly - optional
-    compile('com.daisy.cauly:Daisy-Mediation-Cauly:0.9.0.4')
+    compile('com.daisy.cauly:Daisy-Mediation-Cauly:0.9.0.5')
     
 
 ### 참고
@@ -79,6 +84,8 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
            multiDexEnable true 
     } 
 inmobi sdk 는 picasso library를 추가적으로 요구합니다. minSdkVersion 15이상 요구합니다.
+
+mopub sdk 는 minSdkVersion 16이상 요구합니다.
 
 smaato sdk 는 sample project 에 app/libs 에 SOMAAndroid-7.2.1-release.aar 를 사용 app의 app/libs 에 복사해서 사용합니다.
               minSdkVersion 16이상 요구합니다.
@@ -93,13 +100,13 @@ smaato sdk 는 sample project 에 app/libs 에 SOMAAndroid-7.2.1-release.aar 를
 ### 지원 SDK 네트워크
  | 이름 | 네트워크 SDK | SDK 버전 | 지원되는 광고 형식 |
  | :------------ | :-----------: | :-------------------: |-------------------: |
- | Daisy SDK | [Android](http://docs.onemobilesdk.aol.com/android-ad-sdk/index.html) | 0.9.0.12 | 배너, 전면 광고, 엔딩 광고, 인트로 광고, 풀사이즈 광고 |
- | AdMob | [Android](https://developers.google.com/admob/android/sdk)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
- | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
-| Inmobi | [Android](https://korea.inmobi.com/)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
-| Mopub | [Android](https://developers.mopub.com/docs/ui/)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
-| Cauly | [Android](https://github.com/cauly/Android-SDK)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
-| Smaato | [Android](https://spx.smaato.com/publisherportal/)| 0.9.0.4 | 배너, 전면 광고, 엔딩 광고 |
+ | Daisy SDK | [Android](http://docs.onemobilesdk.aol.com/android-ad-sdk/index.html) | 0.9.0.16 | 배너, 전면 광고, 엔딩 광고, 인트로 광고, 풀사이즈 광고 |
+ | AdMob | [Android](https://developers.google.com/admob/android/sdk)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
+ | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
+| Inmobi | [Android](https://korea.inmobi.com/)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
+| Mopub | [Android](https://developers.mopub.com/docs/ui/)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
+| Cauly | [Android](https://github.com/cauly/Android-SDK)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
+| Smaato | [Android](https://spx.smaato.com/publisherportal/)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
 
 최신라이브러리는 [여기](https://bintray.com/daisy6/maven)에서 확인하실 수 있습니다.
 
