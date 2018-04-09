@@ -65,13 +65,13 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
     compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.5')
     
 
-    //mopub - optional
-    compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.5')
+    //mopub - optional    
     compile('com.mopub:mopub-sdk:4.20.0@aar') {
         transitive = true
         exclude module: 'libAvid-mopub'
         exclude module: 'moat-mobile-app-kit'
     }
+    compile('com.daisy.mopub:Daisy-Mediation-Mopub:0.9.0.5')
 
     //cauly - optional
     compile('com.daisy.cauly:Daisy-Mediation-Cauly:0.9.0.5')
