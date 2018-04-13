@@ -10,7 +10,7 @@ Daisy 광고 호출시 광고가 없을 경우 Daisy 하우스 배너가 노출�
 
 |Base Request URL|
 |:-------|
-|http://c6.daisy6.com/v1/adreq?code=rj7v0ot0&passback=aHR0cDovL25ld3MubmF0ZS5jb20vRXRjL0FkUmVjdGFuZ2xlSERGbG9hdGluZw==|
+|http://c6.daisy6.com/v1/adreq?code={데이지 인벤토리 key}&passback={base64로 인코딩된 URL}|
 |passback 파라미터 value 값에 base64 encode 된 값을 호출합니다.|
 
 * Request Parameter
