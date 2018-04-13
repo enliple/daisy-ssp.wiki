@@ -32,7 +32,7 @@ Daisy 등록 페이지에서 앱에 광고 단위를 만듭니다.
     }
 
     dependencies {
-                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.16')
+                 compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.17')
     } 
 
 
@@ -46,7 +46,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
 
 
     Dependensies{
-    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.16') //필수
+    compile('com.daisy.mediation.base:Daisy-Mediation-Base:0.9.0.17') //필수
 
     //google admob – optional 
     compile('com.daisy.admob:Daisy-Mediation-AdMob:0.9.0.5') {
@@ -62,6 +62,7 @@ Daisy Mediation SDK 는 타사 네트워크 SDK 및 어댑터를 필요에 따�
     compile "com.squareup.picasso:picasso:2.5.2" //inmobi required
 
     //smaato - optional    
+    compile files('libs/SOMAAndroid-7.2.1-release.aar')
     compile('com.daisy.smaato:Daisy-Mediation-Smaato:0.9.0.5')
     
 
@@ -100,7 +101,7 @@ smaato sdk 는 sample project 에 app/libs 에 SOMAAndroid-7.2.1-release.aar 를
 ### 지원 SDK 네트워크
  | 이름 | 네트워크 SDK | SDK 버전 | 지원되는 광고 형식 |
  | :------------ | :-----------: | :-------------------: |-------------------: |
- | Daisy SDK | [Android](http://docs.onemobilesdk.aol.com/android-ad-sdk/index.html) | 0.9.0.16 | 배너, 전면 광고, 엔딩 광고, 인트로 광고, 풀사이즈 광고 |
+ | Daisy SDK | [Android](http://docs.onemobilesdk.aol.com/android-ad-sdk/index.html) | 0.9.0.17 | 배너, 전면 광고, 엔딩 광고, 인트로 광고, 풀사이즈 광고 |
  | AdMob | [Android](https://developers.google.com/admob/android/sdk)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
  | Facebook audience network | [Android](https://developers.facebook.com/docs/android)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
 | Inmobi | [Android](https://korea.inmobi.com/)| 0.9.0.5 | 배너, 전면 광고, 엔딩 광고 |
@@ -144,7 +145,7 @@ SDK 통합을 완료하려면 AndroidManifest.xml을 업데이트해야합니다
         android:name="com.daisy.mediation.sdk.FullNativeCode"
         android:value="@string/daisy_full_native_code" />
      
-    <!-- [START] ABTEST 시 MobonSDK 추가 부분 optional-->
+    <!-- [START] ABTEST 를 원할 시 협의 후 추가 합니다. optional -->
     <meta-data
         android:name="com.mobon.sdk.MediaCode"
         android:value="YOUR_MEDIA_CODE" />
@@ -222,18 +223,30 @@ Sample Project 의 MainActivity를 참조하세요.
       mDaisySDK.setDaisyBannerCallback(new iDaisyBannerCallback() {
          @Override
          public void onLoadedAdInfo(boolean result, String errorstr) {
-             if (result) {
-             //광고 로딩 성공
-     
-             } else {
-                 //광고 없음
-                 if (errorstr.equals(DaisyKey.EMPTY_AD)) {
-     
-                 } else {
-                       //기타 오류
-                       System.out.println("daisy sdk ad loading error : " + errorstr);
-                        }
-                 }
+            if (result) {
+                    //광고 로딩 성공
+                } else {
+                    //광고 로딩 실패
+                    switch (errorstr) {
+                        case DaisyKey.EMPTY_AD: // 광고 없음
+                            break;
+                        case DaisyKey.EMPTY_AD_CODE: // 광고코드 미설정
+
+                            break;
+                        case DaisyKey.NO_CONNECTION: // 네트워크 오류
+
+                            break;
+                        case DaisyKey.INTERNAL_ERROR: // 기타 오류
+
+                            break;
+                    }
+
+                }
+            }
+
+            @Override
+            public void onAdClicked(String adapterName) {
+                System.out.println("onAdClicked : " + adapterName);
             }
       }); 
 
